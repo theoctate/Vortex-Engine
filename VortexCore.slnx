@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VortexCore/VortexCore.vcxproj" Id="17a17ca1-4e42-410a-b3dd-138591b7c266" />
+</Solution>
